@@ -9,7 +9,7 @@ import { TechScroller } from "@/components/TechScroller";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#FFFFE3] text-[#4A4A4A]">
+    <main className="min-h-screen bg-[#F5F5F5] text-[#4A4A4A]">
       <Header />
 
       <section
